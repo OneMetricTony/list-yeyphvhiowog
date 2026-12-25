@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<meta name="generator" content="jobs-site build_site.py">
+<meta name="build-stamp" content="2026-12-25 18:46:22">
+<title>Job list</title>
+<style>
+:root{color-scheme:light dark;--bg:#ffe3dc;--card:#fff6f2;--ink:#1a1817;--mute:#5f5753;--teal:#0d7680;--cla:#990f3d;--line:#e9c9bf;--hi:#1a7f37;--md:#8a5a00;--lo:#b42318;--nr:#6b6460}
+@media (prefers-color-scheme:dark){:root{--bg:#1c1512;--card:#2a201b;--ink:#f3e9e4;--mute:#b9aca5;--teal:#4fb3bc;--cla:#e0668e;--line:#3d2f28;--hi:#5fcf80;--md:#e0b050;--lo:#ff8a7a;--nr:#a89d97}}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Libre Franklin",system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+.band{padding:clamp(20px,4vw,56px) max(5vw,16px) calc(40px + env(safe-area-inset-bottom,0px));max-width:1340px;margin:0 auto}
+h1{font-weight:800;font-size:clamp(30px,5vw,48px);line-height:1.05;margin:0 0 8px;text-wrap:balance}
+h2{font-weight:800;font-size:24px;margin:32px 0 12px}
+.sub{color:var(--mute);max-width:70ch;margin:0}
+.stats{display:flex;flex-wrap:wrap;gap:16px 24px;margin:20px 0 4px}
+.stat b{display:block;font-size:32px;font-weight:800;line-height:1}
+.stat span{color:var(--mute);font-size:14px}
+.stat.hi b{color:var(--hi)}.stat.md b{color:var(--md)}.stat.lo b{color:var(--lo)}
+.filters{margin:18px 0 6px}
+.chips{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:8px 0}
+.lab{font-size:13px;font-weight:600;color:var(--mute);min-width:3.2em}
+.chip{font:600 15px "Libre Franklin",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;min-height:44px;padding:0 16px;border-radius:22px;border:1.5px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.chip .n{font-weight:400;opacity:.75}
+.chip:focus-visible,a:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.sync{font-size:13px;color:var(--mute);margin:0 0 8px;min-height:1em}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;display:flex;flex-direction:column;gap:6px}
+.card[hidden],h2[hidden],.empty[hidden]{display:none}
+.co{font-size:13px;font-weight:600;color:var(--teal)}
+.card.lo .co{color:var(--cla)}
+.role{font-weight:800;font-size:17px;line-height:1.25;margin:0;overflow-wrap:anywhere}
+.role a{color:inherit;text-decoration:none}
+.role a:hover{text-decoration:underline}
+.meta{font-size:13px;color:var(--mute);display:flex;flex-wrap:wrap;gap:4px 12px}
+.odds{font-size:13px;margin:6px 0 2px;padding:4px 8px;border-radius:8px;border-left:4px solid currentColor;background:rgba(0,0,0,.03)}
+.odds b{font-weight:800}
+.odds.hi{color:var(--hi)}.odds.md{color:var(--md)}.odds.lo{color:var(--lo)}.odds.nr{color:var(--nr)}
+.tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:auto;padding-top:8px}
+.tag{font-size:13px;padding:2px 9px;border-radius:10px;background:var(--bg);border:1px solid var(--line)}
+.tag.t{color:var(--mute)}
+.tag.n{color:var(--teal);border-color:var(--teal)}
+.empty{color:var(--mute);padding:20px 0}
+.note{font-size:13px;color:var(--mute);margin-top:28px;max-width:70ch}
+</style></head><body>
+<main class="band">
+<h1>24 jobs, not graded yet</h1>
+<p class="sub">Job cards collected from public job search pages. Each one is graded high, medium or low from what its card shows: topic, level, place and date. Built 2026-12-25 18:46.</p>
+<div class="stats"><div class="stat"><b>24</b><span>jobs</span></div><div class="stat hi"><b>0</b><span>high</span></div><div class="stat md"><b>0</b><span>medium</span></div><div class="stat lo"><b>0</b><span>low</span></div><div class="stat"><b>24</b><span>not graded</span></div></div>
+<div class="filters">
+<div class="chips" role="group" aria-label="Grade"><span class="lab">Grade</span><button class="chip" type="button" data-k="g" data-v="all" aria-pressed="true">All</button><button class="chip" type="button" data-k="g" data-v="high" aria-pressed="false">High <span class="n">0</span></button><button class="chip" type="button" data-k="g" data-v="medium" aria-pressed="false">Medium <span class="n">0</span></button><button class="chip" type="button" data-k="g" data-v="low" aria-pressed="false">Low <span class="n">0</span></button><button class="chip" type="button" data-k="g" data-v="none" aria-pressed="false">Not graded <span class="n">24</span></button></div>
+<div class="chips" role="group" aria-label="Topic"><span class="lab">Topic</span><button class="chip" type="button" data-k="t" data-v="all" aria-pressed="true">All</button><button class="chip" type="button" data-k="t" data-v="quantum" aria-pressed="false">Quantum <span class="n">19</span></button><button class="chip" type="button" data-k="t" data-v="prompt" aria-pressed="false">Prompt <span class="n">5</span></button></div>
+<div class="chips" role="group" aria-label="Site"><span class="lab">Site</span><button class="chip" type="button" data-k="s" data-v="all" aria-pressed="true">All</button><button class="chip" type="button" data-k="s" data-v="linkedin" aria-pressed="false">LinkedIn <span class="n">22</span></button><button class="chip" type="button" data-k="s" data-v="indeed" aria-pressed="false">Indeed <span class="n">2</span></button></div>
+</div>
+<p class="sync" id="count" aria-live="polite"></p>
+<div class="grid" id="grid">
+
+</div>
+<h2 id="later">Not graded yet</h2>
+<div class="grid" id="grid-later">
+<article class="card nr" data-g="none" data-t="quantum" data-s="linkedin"><div class="co">Xanadu</div><h3 class="role"><a href="https://www.linkedin.com/jobs/view/4505938972/" target="_blank" rel="noopener noreferrer">AI Specialist - Formal &amp; Symbolic Methods</a></h3><div class="meta"><span>Toronto, ON (Hybrid)</span><span>Posted 2 days ago</span></div><p class="odds nr">Not graded yet</p><div class="tags"><span class="tag">quantum</span><span class="tag t">LinkedIn</span></div></article>
+<article class="card nr" data-g="none" data-t="quantum" data-s="linkedin"><div class="co">Xanadu</div><h3 class="role"><a href="https://www.linkedin.com/jobs/view/4492612808/" target="_blank" rel="noopener noreferrer">Photonics AI Engineer - Component Inverse Design</a></h3><div class="meta"><span>Toronto, ON (Hybrid)</span><span>Posted 2 days ago</span></div><p class="odds nr">Not graded yet</p><div class="tags"><span class="tag">quantum</span><span class="tag t">LinkedIn</span></div></article>
+<article class="card nr" data-g="none" data-t="quantum" data-s="linkedin"><div class="co">Xanadu</div><h3 class="role"><a href="https://www.linkedin.com/jobs/view/4492630167/" target="_blank" rel="noopener noreferrer">Photonics AI Engineer - Fabrication-Aware Design</a></h3><div class="meta"><span>Toronto, ON (Hybrid)</span><span>Posted 2 days ago</span></div><p class="odds nr">Not graded yet</p><div class="tags"><span class="tag">quantum</span><span class="tag t">LinkedIn</span></div></article>
+<article class="card nr" data-g="none" data-t="quantum" data-s="linkedin"><div class="co">Xanadu</div><h3 class="role"><a href="https://www.linkedin.com/jobs/view/4492612811/" target="_blank" rel="noopener noreferrer">Photonics AI Engineer - Layout &amp; Verification</a></h3><div class="meta"><span>Toronto, ON (Hybrid)</span><span>Posted 2 days ago</span></div><p class="odds nr">Not graded yet</p><div class="tags"><span class="tag">quantum</span><span class="tag t">LinkedIn</span></div></article>
+<article class="card nr" data-g="none" data-t="prompt" data-s="linkedin"><div class="co">Deloitte</div><h3 class="role"><a href="https://www.linkedin.com/jobs/view/4503842705/" target="_blank" rel="noopener noreferrer">GenAI &amp; Python Specialist - Operate (Future Opportunity)</a></h3><div class="meta"><span>Toronto, ON</span><span>Posted 2 days ago</span></div><p class="odds nr">Not graded yet</p><div class="tags"><span class="tag">prompt</span><span class="tag t">LinkedIn</span></div></article>
+<article class="card nr" data-g="none" data-t="quantum" data-s="linkedin"><div class="co">Xanadu</div><h3 class="role"><a href="https://www.linkedin.com/jobs/view/4505434439/" target="_blank" rel="noopener noreferrer">Quantum Architecture Scientist - Decoding</a></h3><div class="meta"><span>Toronto, ON (Hybrid)</span><span>Posted 3 days ago</span></div><p class="odds nr">Not graded yet</p><div class="tags"><span class="tag">quantum</span><span class="tag t">LinkedIn</span></div></article>
+<article class="card nr" data-g="none" data-t="quantum" data-s="linkedin"><div class="co">Xanadu</div><h3 class="role"><a href="https://www.linkedin.com/jobs/view/4505424721/" target="_blank" rel="noopener noreferrer">Quantum Architecture Scientist</a></h3><div class="meta"><span>Toronto, ON (Hybrid)</span><span>Posted 3 days ago</span></div><p class="odds nr">Not graded yet</p><div class="tags"><span class="tag">quantum</span><span class="tag t">LinkedIn</span></div></article>
+<article class="card nr" data-g="none" data-t="quantum" data-s="linkedin"><div class="co">Xanadu</div><h3 class="role"><a href="https://www.linkedin.com/jobs/view/4505446008/" target="_blank" rel="noopener noreferrer">Fullstack Software Developer</a></h3><div class="meta"><span>Toronto, ON (Hybrid)</span><span>Posted 3 days ago</span></div><p class="odds nr">Not graded yet</p><div class="tags"><span class="tag">quantum</span><span class="tag t">LinkedIn</span></div></article>
+<article class="card nr" data-g="none" data-t="quantum" data-s="linkedin"><div class="co">Xanadu</div><h3 class="role"><a href="https://www.linkedin.com/jobs/view/4505433395/" target="_blank" rel="noopener noreferrer">Photonics Engineer - Experimentalist</a></h3><div class="meta"><span>Toronto, ON (Hybrid)</span><span>Posted 3 days ago</span></div><p class="odds nr">Not graded yet</p><div class="tags"><span class="tag">quantum</span><span class="tag t">LinkedIn</span></div></article>
+<article class="card nr" data-g="none" data-t="quantum" data-s="linkedin"><div class="co">Xanadu</div><h3 class="role"><a href="https://www.linkedin.com/jobs/view/4505430433/" target="_blank" rel="noopener noreferrer">Process Integration Engineer</a></h3><div class="meta"><span>Toronto, ON (Hybrid)</span><span>Posted 3 days ago</span></div><p class="odds nr">Not graded yet</p><div class="tags"><span class="tag">quantum</span><span class="tag t">LinkedIn</span></div></article>
+<article class="card nr" data-g="none" data-t="quantum" data-s="linkedin"><div class="co">Xanadu</div><h3 class="role"><a href="https://www.linkedin.com/jobs/view/4505440096/" target="_blank" rel="noopener noreferrer">Opto-Electronic Development Engineer</a></h3><div class="meta"><span>Toronto, ON (Hybrid)</span><span>Posted 3 days ago</span></div><p class="odds nr">Not graded yet</p><div class="tags"><span class="tag">quantum</span><span class="tag t">LinkedIn</span></div></article>
+<article class="card nr" data-g="none" data-t="quantum" data-s="linkedin"><div class="co">Xanadu</div><h3 class="role"><a href="https://www.linkedin.com/jobs/view/4505429365/" target="_blank" rel="noopener noreferrer">Photonics Design and Control Engineer</a></h3><div class="meta"><span>Toronto, ON (Hybrid)</span><span>Posted 3 days ago</span></div><p class="odds nr">Not graded yet</p><div class="tags"><span class="tag">quantum</span><span class="tag t">LinkedIn</span></div></article>
+<article class="card nr" data-g="none" data-t="quantum" data-s="linkedin"><div class="co">Xanadu</div><h3 class="role"><a href="https://www.linkedin.com/jobs/view/4505442102/" target="_blank" rel="noopener noreferrer">Packaging Engineer - Die Bonding Process</a></h3><div class="meta"><span>Toronto, ON (Hybrid)</span><span>Posted 3 days ago</span></div><p class="odds nr">Not graded yet</p><div class="tags"><span class="tag">quantum</span><span class="tag t">LinkedIn</span></div></article>
+<article class="card nr" data-g="none" data-t="quantum" data-s="linkedin"><div class="co">NVIDIA</div><h3 class="role"><a href="https://www.linkedin.com/jobs/view/4467127506/" target="_blank" rel="noopener noreferrer">PhD Research Intern, Quantum and AI for Chemistry - 2027</a></h3><div class="meta"><span>Toronto, ON</span><span>Posted 1 week ago</span></div><p class="odds nr">Not graded yet</p><div class="tags"><span class="tag n">Entry level</span><span class="tag">quantum</span><span class="tag t">LinkedIn</span></div></article>
+<article class="card nr" data-g="none" data-t="prompt" data-s="linkedin"><div class="co">RBC</div><h3 class="role"><a href="https://www.linkedin.com/jobs/view/4494409728/" target="_blank" rel="noopener noreferrer">Data Scientist and AI Engineer Autonomous AI Agents (LLMs and Deep Learning)</a></h3><div class="meta"><span>Toronto, ON</span><span>Posted 1 week ago</span></div><p class="odds nr">Not graded yet</p><div class="tags"><span class="tag">prompt</span><span class="tag t">LinkedIn</span></div></article>
+<article class="card nr" data-g="none" data-t="quantum" data-s="linkedin"><div class="co">Xanadu</div><h3 class="role"><a href="https://www.linkedin.com/jobs/view/4501986470/" target="_blank" rel="noopener noreferrer">Packaging Technician - Wire Bonding</a></h3><div class="meta"><span>Toronto, ON (On-site)</span><span>Posted 1 week ago</span></div><p class="odds nr">Not graded yet</p><div class="tags"><span class="tag">quantum</span><span class="tag t">LinkedIn</span></div></article>
+<article class="card nr" data-g="none" data-t="quantum" data-s="linkedin"><div class="co">Xanadu</div><h3 class="role"><a href="https://www.linkedin.com/jobs/view/4496473684/" target="_blank" rel="noopener noreferrer">Cloud Engineer</a></h3><div class="meta"><span>Toronto, ON (Hybrid)</span><span>Posted 2 weeks ago</span></div><p class="odds nr">Not graded yet</p><div class="tags"><span class="tag">quantum</span><span class="tag t">LinkedIn</span></div></article>
+<article class="card nr" data-g="none" data-t="prompt" data-s="linkedin"><div class="co">TD</div><h3 class="role"><a href="https://www.linkedin.com/jobs/view/4500494106/" target="_blank" rel="noopener noreferrer">Machine Learning Engineer II - Generative &amp; Agentic AI</a></h3><div class="meta"><span>Toronto, ON (On-site)</span><span>Posted 2 weeks ago</span></div><p class="odds nr">Not graded yet</p><div class="tags"><span class="tag">prompt</span><span class="tag t">LinkedIn</span></div></article>
+<article class="card nr" data-g="none" data-t="quantum" data-s="linkedin"><div class="co">Xanadu</div><h3 class="role"><a href="https://www.linkedin.com/jobs/view/4496467676/" target="_blank" rel="noopener noreferrer">Packaging Technician (Wafer Dicing)</a></h3><div class="meta"><span>Toronto, ON (On-site)</span><span>Posted 2 weeks ago</span></div><p class="odds nr">Not graded yet</p><div class="tags"><span class="tag">quantum</span><span class="tag t">LinkedIn</span></div></article>
+<article class="card nr" data-g="none" data-t="quantum" data-s="linkedin"><div class="co">Xanadu</div><h3 class="role"><a href="https://www.linkedin.com/jobs/view/4496477720/" target="_blank" rel="noopener noreferrer">Layout &amp; Design Engineer - SNSPDs (Superconducting Nanowire Single Photon Detectors)</a></h3><div class="meta"><span>Toronto, ON (Hybrid)</span><span>Posted 2 weeks ago</span></div><p class="odds nr">Not graded yet</p><div class="tags"><span class="tag">quantum</span><span class="tag t">LinkedIn</span></div></article>
+<article class="card nr" data-g="none" data-t="quantum" data-s="linkedin"><div class="co">Xanadu</div><h3 class="role"><a href="https://www.linkedin.com/jobs/view/4505442059/" target="_blank" rel="noopener noreferrer">Quantum Architecture Research Software Developer</a></h3><div class="meta"><span>Toronto, ON (Hybrid)</span></div><p class="odds nr">Not graded yet</p><div class="tags"><span class="tag">quantum</span><span class="tag t">LinkedIn</span></div></article>
+<article class="card nr" data-g="none" data-t="quantum" data-s="linkedin"><div class="co">Xanadu</div><h3 class="role"><a href="https://www.linkedin.com/jobs/view/4489652223/" target="_blank" rel="noopener noreferrer">AI Specialist - GPU Computational Physics</a></h3><div class="meta"><span>Toronto, ON (Hybrid)</span></div><p class="odds nr">Not graded yet</p><div class="tags"><span class="tag">quantum</span><span class="tag t">LinkedIn</span></div></article>
+<article class="card nr" data-g="none" data-t="prompt" data-s="indeed"><div class="co">Innodata Inc.</div><h3 class="role"><a href="https://ca.indeed.com/viewjob?jk=c4355614c1286c9d" target="_blank" rel="noopener noreferrer">Generative AI Associate Korean Speaking - Flexible Hours</a></h3><div class="meta"><span>Remote in Winnipeg, MB</span></div><p class="odds nr">Not graded yet</p><div class="tags"><span class="tag">prompt</span><span class="tag t">Indeed</span></div></article>
+<article class="card nr" data-g="none" data-t="prompt" data-s="indeed"><div class="co">Innodata Inc.</div><h3 class="role"><a href="https://ca.indeed.com/viewjob?jk=08148d8f46d0f6a5" target="_blank" rel="noopener noreferrer">Generative AI Associate French Speaking - Flexible Hours</a></h3><div class="meta"><span>Remote in Toronto, ON</span></div><p class="odds nr">Not graded yet</p><div class="tags"><span class="tag">prompt</span><span class="tag t">Indeed</span></div></article>
+</div>
+<p class="empty" id="empty" hidden>Nothing matches. Pick another filter.</p>
+<p class="note">A grade is a quick read of the job card only. Open the post to check what it really asks for. Cards are shown as they were when collected; a post may have closed since.</p>
+</main>
+<script>
+(function(){
+var pick={g:'all',t:'all',s:'all'};
+var cards=[].slice.call(document.querySelectorAll('.card'));
+function draw(){
+ var shown=0,open=0;
+ cards.forEach(function(c){
+  var ok=(pick.g==='all'||c.dataset.g===pick.g)&&(pick.t==='all'||c.dataset.t===pick.t)&&(pick.s==='all'||c.dataset.s===pick.s);
+  c.hidden=!ok;
+  if(ok){shown++;if(c.dataset.g==='none'){open++;}}
+ });
+ [].forEach.call(document.querySelectorAll('.chip'),function(b){b.setAttribute('aria-pressed',String(pick[b.dataset.k]===b.dataset.v));});
+ var head=document.getElementById('later');if(head){head.hidden=!open;}
+ document.getElementById('empty').hidden=shown>0;
+ document.getElementById('count').textContent='Showing '+shown+' of '+cards.length+' jobs';
+}
+document.addEventListener('click',function(e){
+ var b=e.target.closest?e.target.closest('.chip'):null;
+ if(!b){return;}
+ pick[b.dataset.k]=b.dataset.v;draw();
+});
+draw();
+})();
+</script>
+</body></html>
